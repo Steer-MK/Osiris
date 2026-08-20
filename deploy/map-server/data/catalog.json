@@ -1,0 +1,25 @@
+{
+    "catalog_version":  1,
+    "default_flat":  "flat-global-low-v2026.03.31",
+    "default_terrain":  "terrain-global-low-v2026.05.11",
+    "packages":  {
+                     "embedded-flat":  {
+                                           "kind":  "vector",
+                                           "version":  "embedded-v1",
+                                           "manifest_url":  "/maps/embedded-flat/manifest.json",
+                                           "style_url":  "/maps/embedded-flat/style.json"
+                                       },
+                     "flat-global-low-v2026.03.31":  {
+                                                         "kind":  "vector",
+                                                         "version":  "v2026.03.31",
+                                                         "manifest_url":  "/maps/flat-global-low-v2026.03.31/manifest.json",
+                                                         "style_url":  "/maps/flat-global-low-v2026.03.31/style.json"
+                                                     },
+                     "terrain-global-low-v2026.05.11":  {
+                                                            "kind":  "terrain",
+                                                            "version":  "v2026.05.11",
+                                                            "manifest_url":  "/maps/terrain-global-low-v2026.05.11/manifest.json",
+                                                            "style_url":  "/maps/terrain-global-low-v2026.05.11/style.json"
+                                                        }
+                 }
+}

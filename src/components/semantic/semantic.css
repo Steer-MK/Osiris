@@ -1,0 +1,741 @@
+.semantic-directory,
+.semantic-review,
+.semantic-details,
+.semantic-track {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+}
+
+.semantic-track {
+  margin: 0;
+}
+
+.semantic-panel-heading,
+.semantic-details__header,
+.semantic-review-card__top,
+.semantic-review-card__match,
+.semantic-summary,
+.semantic-row__main,
+.semantic-row__meta,
+.semantic-evidence {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.semantic-kicker,
+.semantic-section__heading,
+.semantic-row__meta,
+.semantic-entity-row small,
+.semantic-evidence span,
+.semantic-review-card__top small,
+.semantic-review-card__match span,
+.semantic-features {
+  color: var(--text-muted);
+  font-size: 9px;
+  letter-spacing: 0;
+}
+
+.semantic-panel-heading h1,
+.semantic-details h2 {
+  margin: 3px 0 0;
+  color: var(--text-primary);
+  font-size: 15px;
+  letter-spacing: 0;
+}
+
+.semantic-panel-heading h1 span {
+  color: var(--gold-primary);
+  font-size: 11px;
+}
+
+.semantic-count {
+  display: grid;
+  min-width: 28px;
+  height: 28px;
+  place-items: center;
+  color: var(--cyan-primary);
+  background: rgba(var(--cyan-rgb), 0.08);
+  border: 1px solid rgba(var(--cyan-rgb), 0.2);
+  border-radius: 50%;
+  font-size: 9px;
+}
+
+.semantic-icon-button,
+.semantic-review-card__actions button {
+  display: inline-flex;
+  min-width: 28px;
+  height: 28px;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 0 7px;
+  color: var(--cyan-primary);
+  background: rgba(var(--cyan-rgb), 0.07);
+  border: 1px solid rgba(var(--cyan-rgb), 0.22);
+  border-radius: 4px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 8px;
+}
+
+.semantic-icon-button {
+  width: 28px;
+  padding: 0;
+}
+
+.semantic-icon-button:hover,
+.semantic-review-card__actions button:hover:not(:disabled) {
+  background: rgba(var(--cyan-rgb), 0.14);
+  border-color: rgba(var(--cyan-rgb), 0.4);
+}
+
+.semantic-icon-button:disabled,
+.semantic-review-card__actions button:disabled {
+  opacity: 0.35;
+  cursor: wait;
+}
+
+.semantic-search {
+  display: flex;
+  height: 30px;
+  min-width: 0;
+  align-items: center;
+  margin: 12px 0 10px;
+  padding: 0 8px;
+  color: var(--text-secondary);
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+.semantic-search:focus-within {
+  border-color: rgba(var(--cyan-rgb), 0.42);
+}
+
+.semantic-search input {
+  width: 100%;
+  min-width: 0;
+  padding-left: 7px;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  font: inherit;
+  font-size: 10px;
+}
+
+.semantic-directory__list,
+.semantic-review__list,
+.semantic-list,
+.semantic-directory__group {
+  display: grid;
+  gap: 6px;
+}
+
+.semantic-directory__group + .semantic-directory__group {
+  margin-top: 12px;
+}
+
+.semantic-entity-row {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 8px;
+  color: inherit;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid transparent;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.semantic-entity-row:hover,
+.semantic-entity-row--selected {
+  background: rgba(var(--cyan-rgb), 0.08);
+  border-color: rgba(var(--cyan-rgb), 0.28);
+}
+
+.semantic-entity-row__marker {
+  width: 5px;
+  height: 5px;
+  flex: 0 0 5px;
+  background: var(--cyan-primary);
+  box-shadow: 0 0 8px currentColor;
+}
+
+.semantic-entity-row__body {
+  display: grid;
+  min-width: 0;
+  flex: 1;
+  gap: 4px;
+}
+
+.semantic-entity-row__body strong,
+.semantic-row__main strong {
+  overflow: hidden;
+  color: var(--text-primary);
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.semantic-entity-row__body small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.semantic-status {
+  display: inline-flex;
+  flex: 0 0 auto;
+  padding: 3px 5px;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  font-size: 8px;
+  letter-spacing: 0;
+}
+
+.semantic-status--green {
+  color: var(--alert-green);
+}
+
+.semantic-status--gold {
+  color: var(--gold-primary);
+}
+
+.semantic-status--cyan {
+  color: var(--cyan-primary);
+}
+
+.semantic-status--red {
+  color: var(--alert-red);
+}
+
+.semantic-details__header {
+  min-width: 0;
+  align-items: flex-start;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.semantic-details__header > div {
+  min-width: 0;
+}
+
+.semantic-details__header h2 {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.semantic-id,
+.semantic-field-meta {
+  color: var(--text-muted);
+  font-size: 8px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.semantic-id {
+  margin-top: 5px;
+}
+
+.semantic-field-meta {
+  line-height: 1.45;
+}
+
+.semantic-summary {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  padding: 10px 0;
+  color: var(--text-muted);
+  font-size: 9px;
+  letter-spacing: 0;
+}
+
+.semantic-summary strong {
+  color: var(--gold-primary);
+  font-size: 11px;
+}
+
+.semantic-section {
+  margin-top: 12px;
+}
+
+.semantic-section__heading {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 6px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.semantic-section__heading span {
+  color: var(--cyan-primary);
+}
+
+.semantic-attribute-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 10px;
+  margin-top: 6px;
+}
+
+.semantic-attribute {
+  display: grid;
+  min-width: 0;
+  gap: 4px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.semantic-attribute span {
+  color: var(--text-muted);
+  font-size: 8px;
+}
+
+.semantic-attribute strong {
+  color: var(--text-primary);
+  font-size: 10px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.semantic-attribute input {
+  width: 100%;
+  min-width: 0;
+  padding: 5px 6px;
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+  outline: 0;
+  font: inherit;
+  font-size: 9px;
+}
+
+.semantic-row,
+.semantic-evidence,
+.semantic-review-card {
+  padding: 9px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 0;
+  border-left: 2px solid rgba(var(--cyan-rgb), 0.38);
+  border-radius: 0 4px 4px 0;
+}
+
+.semantic-row__main {
+  min-width: 0;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.semantic-row__main span {
+  color: var(--text-secondary);
+  font-size: 10px;
+  overflow-wrap: anywhere;
+}
+
+.semantic-row__meta {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  margin-top: 7px;
+  font-size: 8px;
+}
+
+.semantic-evidence {
+  min-width: 0;
+  justify-content: flex-start;
+  margin-top: 8px;
+  border-left-color: rgba(0, 230, 118, 0.5);
+}
+
+.semantic-review-card strong,
+.semantic-evidence strong,
+.semantic-review-card__resolution,
+.semantic-features span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.semantic-review {
+  border-top: 0;
+}
+
+.semantic-review__tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  margin: 12px 0;
+  padding: 3px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 4px;
+}
+
+.semantic-review__tab {
+  min-height: 28px;
+  color: var(--text-muted);
+  background: transparent;
+  border: 0;
+  border-radius: 3px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 9px;
+}
+
+.semantic-review__tab--active {
+  color: var(--gold-primary);
+  background: rgba(var(--gold-rgb), 0.1);
+}
+
+.semantic-review-card {
+  border-left-color: rgba(var(--gold-rgb), 0.5);
+}
+
+.semantic-review-card__top {
+  min-width: 0;
+  align-items: flex-start;
+}
+
+.semantic-review-card__top > div,
+.semantic-review-card__match {
+  min-width: 0;
+}
+
+.semantic-review-card__top small {
+  display: block;
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+
+.semantic-score {
+  flex: 0 0 auto;
+  color: var(--gold-primary);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.semantic-review-card__match {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 4px 8px;
+  margin-top: 10px;
+  font-size: 9px;
+}
+
+.semantic-review-card__match strong {
+  font-size: 9px;
+  text-align: right;
+}
+
+.semantic-review-card__version {
+  grid-column: 1 / -1;
+  color: var(--cyan-primary);
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.semantic-review-card__section,
+.semantic-review-card__resolution {
+  display: grid;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.semantic-review-card__label,
+.semantic-review-card__resolution {
+  color: var(--text-muted);
+  font-size: 8px;
+}
+
+.semantic-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 2px;
+  font-size: 8px;
+}
+
+.semantic-features span {
+  padding: 3px 5px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 3px;
+}
+
+.semantic-review-card__actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.semantic-review-card__actions button {
+  width: auto;
+  min-width: 0;
+}
+
+.semantic-review-card__actions button span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.semantic-reassign {
+  display: grid;
+  gap: 4px;
+  margin-top: 9px;
+  color: var(--text-muted);
+  font-size: 8px;
+  letter-spacing: 0;
+}
+
+.semantic-reassign input,
+.semantic-reassign textarea {
+  width: 100%;
+  min-height: 28px;
+  padding: 5px 7px;
+  color: var(--text-secondary);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 3px;
+  outline: 0;
+  font: inherit;
+  font-size: 9px;
+  resize: vertical;
+}
+
+.semantic-reassign textarea {
+  min-height: 48px;
+}
+
+.semantic-reassign input:focus,
+.semantic-reassign textarea:focus {
+  border-color: rgba(var(--cyan-rgb), 0.42);
+}
+
+.semantic-empty,
+.semantic-loading,
+.semantic-error {
+  padding: 16px 8px;
+  color: var(--text-muted);
+  font-size: 10px;
+}
+
+.semantic-empty--large {
+  display: grid;
+  height: 100%;
+  min-height: 240px;
+  place-items: center;
+}
+
+.semantic-error {
+  margin: 8px 0;
+  color: var(--alert-red);
+  background: rgba(255, 61, 61, 0.08);
+  border: 1px solid rgba(255, 61, 61, 0.25);
+  border-radius: 4px;
+}
+
+.semantic-track__load {
+  width: 100%;
+  min-height: 30px;
+  margin-top: 10px;
+  color: var(--cyan-primary);
+  background: rgba(var(--cyan-rgb), 0.08);
+  border: 1px solid rgba(var(--cyan-rgb), 0.24);
+  border-radius: 4px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 9px;
+}
+
+.semantic-track__load:hover:not(:disabled) {
+  background: rgba(var(--cyan-rgb), 0.14);
+  border-color: rgba(var(--cyan-rgb), 0.42);
+}
+
+.semantic-track__load:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.semantic-track__point {
+  width: 100%;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.semantic-track__point--selected {
+  background: rgba(var(--cyan-rgb), 0.1);
+  border-left-color: var(--cyan-primary);
+}
+
+.semantic-recon-entry {
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  gap: 7px;
+  padding: 0 10px;
+  color: var(--cyan-primary);
+  background: rgba(8, 10, 20, 0.9);
+  border: 1px solid rgba(var(--cyan-rgb), 0.24);
+  border-radius: 8px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  backdrop-filter: blur(14px);
+}
+
+.semantic-recon-entry--closed {
+  width: 38px;
+  padding: 0;
+  justify-content: center;
+}
+
+.semantic-recon-drawer {
+  max-height: calc(100vh - 88px);
+  overflow: hidden;
+  color: var(--text-primary);
+  background: rgba(8, 10, 20, 0.9);
+  border: 1px solid rgba(var(--cyan-rgb), 0.18);
+  border-radius: 12px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(20px);
+}
+
+.semantic-recon-drawer__header {
+  display: flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.semantic-recon-drawer__header h2 {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 2px 0 0;
+  color: var(--text-primary);
+  font-size: 12px;
+}
+
+.semantic-recon-drawer__controls {
+  display: flex;
+  gap: 5px;
+}
+
+.semantic-recon-drawer__summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  color: var(--text-muted);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  font-size: 8px;
+}
+
+.semantic-recon-drawer__summary button {
+  margin-left: auto;
+  padding: 3px 6px;
+  color: var(--cyan-primary);
+  background: rgba(var(--cyan-rgb), 0.06);
+  border: 1px solid rgba(var(--cyan-rgb), 0.18);
+  border-radius: 3px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 8px;
+}
+
+.semantic-recon-drawer__list {
+  display: grid;
+  gap: 5px;
+  max-height: calc(100vh - 184px);
+  padding: 8px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.semantic-recon-system {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 4px;
+}
+
+.semantic-recon-system__body {
+  display: grid;
+  min-width: 0;
+  flex: 1;
+  gap: 4px;
+}
+
+.semantic-recon-system__body strong,
+.semantic-recon-system__body small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.semantic-recon-system__body strong {
+  color: var(--text-primary);
+  font-size: 10px;
+}
+
+.semantic-recon-system__body small {
+  color: var(--text-muted);
+  font-size: 8px;
+}
+
+.semantic-recon-system__toggle {
+  display: inline-flex;
+  min-width: 58px;
+  height: 26px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 0 6px;
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 8px;
+}
+
+.semantic-recon-system__toggle--on {
+  color: var(--cyan-primary);
+  background: rgba(var(--cyan-rgb), 0.08);
+  border-color: rgba(var(--cyan-rgb), 0.24);
+}
+
+.semantic-spin {
+  animation: semantic-spin 0.8s linear infinite;
+}
+
+@keyframes semantic-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .semantic-spin {
+    animation: none;
+  }
+}

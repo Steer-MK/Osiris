@@ -1,0 +1,4 @@
+fixtures/intelligence/** -text
+fixtures/maps/**/*.fixture -text
+fixtures/maps/**/*.json text eol=lf
+deploy/map-server/**/*.json text eol=lf

@@ -1,0 +1,183 @@
+name: osiris-offline
+
+x-backend-environment: &backend-environment
+  OSIRIS_DATABASE_URL: postgresql+psycopg://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB}
+  OSIRIS_REDIS_URL: redis://redis:6379/0
+  OSIRIS_MINIO_ENDPOINT: http://minio:9000
+  OSIRIS_MINIO_ACCESS_KEY: ${MINIO_ROOT_USER}
+  OSIRIS_MINIO_SECRET_KEY: ${MINIO_ROOT_PASSWORD}
+
+x-backend-service: &backend-service
+  image: ${OSIRIS_BACKEND_IMAGE}
+  pull_policy: never
+  restart: unless-stopped
+  environment: *backend-environment
+  networks:
+    - offline
+
+services:
+  web:
+    image: ${OSIRIS_WEB_IMAGE}
+    pull_policy: never
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      HOSTNAME: 0.0.0.0
+      OSIRIS_API_URL: http://api:8000
+      OSIRIS_MAP_URL: http://map-server
+    ports:
+      - "127.0.0.1:${OSIRIS_WEB_PORT}:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+      map-server:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - fetch('http://127.0.0.1:3000').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+    networks:
+      - offline
+
+  api:
+    <<: *backend-service
+    command:
+      - sh
+      - -c
+      - alembic upgrade head && exec uvicorn app.main:app --host 0.0.0.0 --port 8000
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      minio:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  resolution-worker:
+    <<: *backend-service
+    command:
+      - python
+      - -m
+      - app.worker
+      - resolution
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - test
+        - -f
+        - /tmp/osiris-worker/resolution.ready
+      interval: 10s
+      timeout: 3s
+      retries: 6
+
+  postgres:
+    image: ${OSIRIS_POSTGIS_IMAGE}
+    pull_policy: never
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - pg_isready -U "$${POSTGRES_USER}" -d "$${POSTGRES_DB}"
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    networks:
+      - offline
+
+  redis:
+    image: ${OSIRIS_REDIS_IMAGE}
+    pull_policy: never
+    restart: unless-stopped
+    command:
+      - redis-server
+      - --appendonly
+      - "yes"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test:
+        - CMD
+        - redis-cli
+        - ping
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    networks:
+      - offline
+
+  minio:
+    image: ${OSIRIS_MINIO_IMAGE}
+    pull_policy: never
+    restart: unless-stopped
+    command:
+      - server
+      - /data
+      - --console-address
+      - :9001
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+    volumes:
+      - minio_data:/data
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - mc ready local
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 10s
+    networks:
+      - offline
+
+  map-server:
+    image: ${OSIRIS_MAP_IMAGE}
+    pull_policy: never
+    restart: unless-stopped
+    volumes:
+      - ./map-server/data:/usr/share/nginx/html:ro
+      - ./map-server/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - test -r /usr/share/nginx/html/catalog.json
+      interval: 10s
+      timeout: 3s
+      retries: 6
+    networks:
+      - offline
+
+volumes:
+  postgres_data:
+  redis_data:
+  minio_data:
+
+networks:
+  offline:
+    internal: true

@@ -1,0 +1,16 @@
+{
+  "package_id": "embedded-flat",
+  "version": "embedded-v1",
+  "kind": "vector",
+  "coverage": [-180, -90, 180, 90],
+  "coordinate_system": "EPSG:4326",
+  "min_zoom": 0,
+  "max_zoom": 0,
+  "files": [
+    {
+      "path": "style.json",
+      "size_bytes": 230,
+      "sha256": "2d1c5adf47042940f717c22ad6499aa44c986b80f440109cd240be47606183da"
+    }
+  ]
+}

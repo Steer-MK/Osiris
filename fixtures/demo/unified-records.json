@@ -1,0 +1,263 @@
+{
+  "schema_version": "1.0",
+  "records": [
+    {
+      "record_id": "demo-radar-east-aircraft-001",
+      "reconnaissance_system": "radar-east",
+      "entity_type": "aircraft",
+      "observed_at": "2026-08-18T01:00:00Z",
+      "annotated_at": "2026-08-18T01:01:00Z",
+      "data": {
+        "longitude": 116.32,
+        "latitude": 39.91,
+        "altitude_m": 8200,
+        "english_name": "EAGLE 01",
+        "target_name": "东部巡逻机一号",
+        "callsign": "EAGLE-01",
+        "batch_number": "BATCH-E-01",
+        "tail_number": "B-7811",
+        "country": "CN",
+        "service": "空军",
+        "target_nature": "军用",
+        "target_category": "巡逻机",
+        "aircraft_model": "Y-9",
+        "category": "飞机",
+        "reconnaissance_system_name": "东部远程雷达",
+        "identification_number": "ID-E-001",
+        "radar_station_number": "RADAR-E-07"
+      }
+    },
+    {
+      "record_id": "demo-radar-east-aircraft-002",
+      "reconnaissance_system": "radar-east",
+      "entity_type": "aircraft",
+      "observed_at": "2026-08-18T02:00:00Z",
+      "annotated_at": "2026-08-18T02:01:00Z",
+      "data": {
+        "longitude": 116.58,
+        "latitude": 39.84,
+        "altitude_m": 8100,
+        "callsign": "EAGLE-01",
+        "tail_number": "B-7811",
+        "aircraft_model": "Y-9",
+        "radar_station_number": "RADAR-E-07"
+      }
+    },
+    {
+      "record_id": "demo-radar-east-aircraft-003",
+      "reconnaissance_system": "radar-east",
+      "entity_type": "aircraft",
+      "observed_at": "2026-08-18T03:00:00Z",
+      "annotated_at": "2026-08-18T03:01:00Z",
+      "data": {
+        "longitude": 116.91,
+        "latitude": 39.73,
+        "altitude_m": 7900,
+        "callsign": "EAGLE-01",
+        "tail_number": "B-7811",
+        "country": "CN",
+        "service": "空军",
+        "target_category": "巡逻机"
+      }
+    },
+    {
+      "record_id": "demo-radar-east-aircraft-004",
+      "reconnaissance_system": "radar-east",
+      "entity_type": "aircraft",
+      "observed_at": "2026-08-18T03:30:00Z",
+      "annotated_at": "2026-08-18T04:00:00Z",
+      "data": {
+        "target_name": "东部巡逻机一号",
+        "affiliation": "东部航空旅",
+        "target_nature": "军用",
+        "tail_number": "B-7811",
+        "ip": null
+      }
+    },
+    {
+      "record_id": "demo-radar-east-aircraft-005",
+      "reconnaissance_system": "radar-east",
+      "entity_type": "aircraft",
+      "observed_at": "2026-08-18T01:15:00Z",
+      "annotated_at": "2026-08-18T01:16:00Z",
+      "data": {
+        "longitude": 117.12,
+        "latitude": 38.76,
+        "altitude_m": 7600,
+        "english_name": "HAWK 02",
+        "callsign": "HAWK-02",
+        "batch_number": "BATCH-E-02",
+        "tail_number": "B-7822",
+        "country": "CN",
+        "service": "空军",
+        "aircraft_model": "J-10",
+        "category": "飞机"
+      }
+    },
+    {
+      "record_id": "demo-radar-east-aircraft-006",
+      "reconnaissance_system": "radar-east",
+      "entity_type": "aircraft",
+      "observed_at": "2026-08-18T02:15:00Z",
+      "annotated_at": "2026-08-18T02:16:00Z",
+      "data": {
+        "longitude": 117.45,
+        "latitude": 38.58,
+        "altitude_m": 7400,
+        "callsign": "HAWK-02",
+        "batch_number": "BATCH-E-02",
+        "tail_number": "B-7822"
+      }
+    },
+    {
+      "record_id": "demo-radar-east-aircraft-007",
+      "reconnaissance_system": "radar-east",
+      "entity_type": "aircraft",
+      "observed_at": "2026-08-18T03:15:00Z",
+      "annotated_at": "2026-08-18T03:16:00Z",
+      "data": {
+        "longitude": 117.77,
+        "latitude": 38.39,
+        "altitude_m": 7200,
+        "callsign": "HAWK-02",
+        "tail_number": "B-7822",
+        "target_category": "制空机"
+      }
+    },
+    {
+      "record_id": "demo-radar-east-unknown-001",
+      "reconnaissance_system": "radar-east",
+      "entity_type": "aircraft",
+      "observed_at": "2026-08-18T01:45:00Z",
+      "annotated_at": "2026-08-18T01:46:00Z",
+      "data": {
+        "longitude": 118.02,
+        "latitude": 38.12,
+        "altitude_m": null,
+        "target_name": "未识别空中目标",
+        "target_nature": "未知",
+        "target_category": "未知"
+      }
+    },
+    {
+      "record_id": "demo-radar-east-unknown-002",
+      "reconnaissance_system": "radar-east",
+      "entity_type": "aircraft",
+      "observed_at": "2026-08-18T02:45:00Z",
+      "annotated_at": "2026-08-18T02:46:00Z",
+      "data": {
+        "longitude": 118.31,
+        "latitude": 37.96,
+        "altitude_m": null,
+        "target_name": "未识别空中目标"
+      }
+    },
+    {
+      "record_id": "demo-radar-east-unknown-003",
+      "reconnaissance_system": "radar-east",
+      "entity_type": "aircraft",
+      "observed_at": "2026-08-18T03:45:00Z",
+      "annotated_at": "2026-08-18T03:46:00Z",
+      "data": {
+        "longitude": 118.62,
+        "latitude": 37.81,
+        "altitude_m": null,
+        "target_name": "未识别空中目标"
+      }
+    },
+    {
+      "record_id": "demo-ais-west-vessel-001",
+      "reconnaissance_system": "ais-west",
+      "entity_type": "vessel",
+      "observed_at": "2026-08-18T01:20:00Z",
+      "annotated_at": "2026-08-18T01:21:00Z",
+      "data": {
+        "longitude": 121.49,
+        "latitude": 31.22,
+        "altitude_m": 0,
+        "english_name": "GUARDIAN",
+        "target_name": "守卫舰",
+        "callsign": "BVCG",
+        "country": "CN",
+        "service": "海军",
+        "ship_class": "护卫舰",
+        "category": "舰船",
+        "mmsi": "413000001",
+        "imo": "IMO9000001"
+      }
+    },
+    {
+      "record_id": "demo-ais-west-vessel-002",
+      "reconnaissance_system": "ais-west",
+      "entity_type": "vessel",
+      "observed_at": "2026-08-18T02:20:00Z",
+      "annotated_at": "2026-08-18T02:21:00Z",
+      "data": {
+        "longitude": 121.72,
+        "latitude": 31.05,
+        "altitude_m": 0,
+        "mmsi": "413000001",
+        "imo": "IMO9000001",
+        "english_name": "GUARDIAN"
+      }
+    },
+    {
+      "record_id": "demo-ais-west-vessel-003",
+      "reconnaissance_system": "ais-west",
+      "entity_type": "vessel",
+      "observed_at": "2026-08-18T03:20:00Z",
+      "annotated_at": "2026-08-18T03:21:00Z",
+      "data": {
+        "longitude": 122.01,
+        "latitude": 30.88,
+        "altitude_m": 0,
+        "mmsi": "413000001",
+        "imo": "IMO9000001",
+        "ship_class": "护卫舰",
+        "target_category": "水面舰艇"
+      }
+    },
+    {
+      "record_id": "demo-ais-west-vessel-004",
+      "reconnaissance_system": "ais-west",
+      "entity_type": "vessel",
+      "observed_at": "2026-08-18T03:30:00Z",
+      "annotated_at": "2026-08-18T04:10:00Z",
+      "data": {
+        "target_name": "守卫舰",
+        "affiliation": "西部舰队",
+        "mmsi": "413000001",
+        "imo": "IMO9000001"
+      }
+    },
+    {
+      "record_id": "demo-ais-west-vessel-005",
+      "reconnaissance_system": "ais-west",
+      "entity_type": "vessel",
+      "observed_at": "2026-08-18T04:00:00Z",
+      "annotated_at": "2026-08-18T04:05:00Z",
+      "data": {
+        "longitude": 122.28,
+        "latitude": 30.74,
+        "altitude_m": 0,
+        "target_name": "守卫舰",
+        "mmsi": "413000001",
+        "imo": "IMO9000001",
+        "target_nature": "军用",
+        "target_category": "水面舰艇"
+      }
+    },
+    {
+      "record_id": "demo-radar-east-aircraft-conflict-001",
+      "reconnaissance_system": "radar-east",
+      "entity_type": "aircraft",
+      "observed_at": "2026-08-18T04:20:00Z",
+      "annotated_at": "2026-08-18T04:25:00Z",
+      "data": {
+        "target_name": "身份冲突演示机",
+        "tail_number": "B-7811",
+        "batch_number": "BATCH-E-02"
+      }
+    }
+  ]
+}

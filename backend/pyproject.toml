@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "osiris-semantic-backend"
+version = "0.1.0"
+description = "Offline semantic data services for OSIRIS."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "alembic>=1.16,<2",
+    "fastapi>=0.116,<0.117",
+    "geoalchemy2>=0.18,<1",
+    "pydantic>=2.13,<3",
+    "psycopg[binary]>=3.2,<4",
+    "pyyaml>=6.0,<7",
+    "sqlalchemy>=2.0,<3",
+    "uvicorn>=0.35,<0.36",
+]
+
+[project.optional-dependencies]
+dev = [
+    "httpx>=0.28,<1",
+    "pytest>=7.4,<9",
+    "pytest-cov>=4.1,<7",
+    "ruff>=0.12,<1",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

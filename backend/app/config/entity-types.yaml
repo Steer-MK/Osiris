@@ -1,0 +1,68 @@
+aircraft:
+  unique_attributes:
+    - transponder_id
+    - registration
+  key_attributes:
+    - callsign
+    - model
+    - position
+    - observed_at
+  attribute_matchers:
+    callsign: fuzzy_string
+    model: exact_string
+    position: geospatial_distance
+    observed_at: time_window
+  attribute_weights:
+    callsign: 0.30
+    model: 0.15
+    position: 0.40
+    observed_at: 0.15
+  auto_merge_threshold: 0.85
+  review_threshold: 0.60
+
+vessel:
+  unique_attributes:
+    - imo
+    - mmsi
+  key_attributes:
+    - callsign
+    - vessel_name
+    - model
+    - position
+    - observed_at
+  attribute_matchers:
+    callsign: fuzzy_string
+    vessel_name: fuzzy_string
+    model: exact_string
+    position: geospatial_distance
+    observed_at: time_window
+  attribute_weights:
+    callsign: 0.20
+    vessel_name: 0.20
+    model: 0.10
+    position: 0.35
+    observed_at: 0.15
+  auto_merge_threshold: 0.85
+  review_threshold: 0.60
+
+net_station:
+  unique_attributes:
+    - device_id
+    - station_code
+  key_attributes:
+    - frequency
+    - location
+    - communication_signature
+    - observed_at
+  attribute_matchers:
+    frequency: numeric_range
+    location: geospatial_distance
+    communication_signature: exact_string
+    observed_at: time_window
+  attribute_weights:
+    frequency: 0.30
+    location: 0.35
+    communication_signature: 0.25
+    observed_at: 0.10
+  auto_merge_threshold: 0.85
+  review_threshold: 0.60
